@@ -26,7 +26,7 @@ description: "Django 的组织法把「谁可以合、谁不能自合、谁批�
 
 # 「开源之道」·论文略读：Django 组织法
 
-> 类型说明：本篇为**制度分析**，一手核验对象是 Django 项目的治理文本与 GitHub 合并记录，不是一篇已发表论文。选题由 `pick-next-recommendation.py` 按「池中最早未推荐」规则选定（#234，入库 2026-11-03，已过期 31 天）。本篇在 11-03 全文深审（`raw/articles/osbook-book-recommendation/django-merger-charter-ai-disclosure-2026-11-03.md`）基础上**新增一次性核验**：把自合抽查从 4 例扩到全量 73 例，并纠正了深审里一处记错的数据。
+> 类型说明：本篇为**制度分析**，一手核验对象是 Django 项目的治理文本与 GitHub 合并记录，不是一篇已发表论文。选题由 `pick-next-recommendation.py` 按「池中最早未推荐」规则选定（#234，入库 2026-11-03，已过期 31 天）。本篇在 2026-11-03 所做的一次全文深审基础上**新增一次性核验**：把自合抽查从 4 例扩到全量 73 例，并纠正了那次深审里一处记错的数据。
 
 ---
 
@@ -271,7 +271,7 @@ Django 的授权同时存在于 GitHub（approvals）、Trac（issue 讨论）�
 - Copilot 指令：`https://raw.githubusercontent.com/django/django/main/.github/copilot-instructions.md`（316 B）
 - 合并实测（GitHub Search API）：`repo:django/django is:pr is:merged merged:>=2026-09-01` → **195 条**；逐条 `repos/django/django/pulls/{n}` 取 `merged_by`，逐条 `pulls/{n}/reviews` 取 APPROVED
 - 无外部批准的四个：`#22067`（1 文件 +2/−2）、`#22285`（2 文件 +2/−5，cherry-pick 自 `#22259`）、`#22286`（1 文件 +27/−23，cherry-pick 自 `#22262`）、`#22381`（3 文件 +1/−36，回滚 `#22333`）
-- 11-03 全文深审（本篇的上游）：`raw/articles/osbook-book-recommendation/django-merger-charter-ai-disclosure-2026-11-03.md`
+- 11-03 全文深审（本篇的上游）：2026-11-03 的一次全文核验，本篇在其基础上把自合抽查从 4 例扩到全量 73 例
 
 ---
 
