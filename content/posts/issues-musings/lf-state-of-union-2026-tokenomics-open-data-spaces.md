@@ -26,7 +26,7 @@ description: "Linux 基金会 CEO Jim Zemlin 与 Open Data Spaces 首席架构�
 
 ![](/images/2026/12/lf-state-of-union-2026-tokenomics-open-data-spaces.jpg)
 
-> （本图由大模型 sensenova-u1.6-lite 和 skill sn-image-base 生成。）
+> 演讲现场：Jim Zemlin 在 2026 Linux 基金会日本开源峰会上的主题演讲《State of the Union》
 
 # Linux 基金会 2026 年度生态报告：AI 时代的开源、Tokenomics 与 Open Data Spaces（完整中文实录）
 
@@ -238,7 +238,7 @@ Tokenomics 基金会每周都会与企业高管沟通，对话几乎都沿着同
 
 ---
 
-## 关于作者
+## 关于整理和翻译人员
 
 ### 「开源之道」·适兕
 
