@@ -1,0 +1,21 @@
+{{- /* 构建期 KaTeX 渲染：config.toml 的 passthrough delimiters 捕获
+       $...$ / $$...$$ / \[...\] / \(...\) 后由这里转成 HTML。
+       此前只有客户端 auto-render（extend_head.html），$...$ 未被 goldmark
+       捕获（缺少 render hook 时 passthrough 原样输出），所以行内公式不渲染。
+       2026-12-18 起统一走 transform.ToMath，客户端 JS 已移除以免二次渲染。
+
+       注意：全站老文章里 $ 作为货币符号、以及 $...$ 跨中文的段落很多，
+       直接 ToMath 会报 KaTeX 错误并炸掉构建（实测 88 处）。
+       所以失败时降级：返回原文（把 inner 包回 $ 原样），warnf 不 errorf。 */ -}}
+{{- $opts := dict "output" "htmlAndMathml" "displayMode" (eq .Type "block") }}
+{{- with try (transform.ToMath .Inner $opts) }}
+  {{- with .Err }}
+    {{- warnf "KaTeX skipped (rendering raw): %s" . }}
+    {{- if eq $.Type "block" }}$${{ .Inner }}$${{ else }}${{ $.Inner }}${{ end }}
+  {{- else }}
+    {{- .Value }}
+  {{- end }}
+{{- else }}
+  {{- warnf "KaTeX skipped (rendering raw): %s" .Inner }}
+  {{- if eq $.Type "block" }}$${{ .Inner }}$${{ else }}${{ $.Inner }}${{ end }}
+{{- end -}}
