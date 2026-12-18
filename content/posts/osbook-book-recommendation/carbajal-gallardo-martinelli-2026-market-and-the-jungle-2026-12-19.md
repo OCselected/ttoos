@@ -22,7 +22,7 @@ categories:
 description: "强制性的等级分配可以是帕累托有效的，但它不最大化剩余——因为货币补偿这条通道被制度本身关掉了。"
 ---
 
-{{< figure src="/media/covers/carbajal-gallardo-martinelli-2026-the-market-and-the-jungle-2026-12-19.jpg" alt="论文略读封面" width="720" >}}
+{{< figure src="/media/covers/carbajal-gallardo-martinelli-2026-market-and-the-jungle-2026-12-19.jpg" alt="论文略读封面" width="720" >}}
 
 ## 论文信息
 
